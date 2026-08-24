@@ -1,0 +1,9 @@
+{
+  "mm_newmod.configuration.title": "MM New Mod Configs",
+  "mm_newmod.configuration.section.mm_newmod.common.toml": "MM New Mod Configs",
+  "mm_newmod.configuration.section.mm_newmod.common.toml.title": "MM New Mod Configs",
+  "mm_newmod.configuration.items": "Item List",
+  "mm_newmod.configuration.logDirtBlock": "Log Dirt Block",
+  "mm_newmod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "mm_newmod.configuration.magicNumber": "Magic Number"
+}
